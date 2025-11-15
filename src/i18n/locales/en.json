@@ -1,0 +1,150 @@
+{
+  "common": {
+    "appName": "Najm",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "comingSoon": "Coming Soon",
+    "required": "This field is required",
+    "invalidPhone": "Invalid phone number",
+    "invalidEmail": "Invalid email address"
+  },
+  "navigation": {
+    "home": "Home",
+    "booking": "Booking",
+    "subscriptions": "Subscriptions",
+    "profile": "Profile",
+    "myBookings": "My Bookings",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "buttons": {
+    "bookNow": "Book Now",
+    "viewDetails": "View Details",
+    "continue": "Continue",
+    "goBack": "Go Back",
+    "tryAgain": "Try Again",
+    "contactSupport": "Contact Support"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Check your internet connection.",
+    "notFound": "Page not found",
+    "unauthorized": "You are not authorized to access this",
+    "validation": "Please check your input",
+    "bookingFailed": "Failed to create booking. Please try again."
+  },
+  "home": {
+    "welcome": "Welcome to Najm",
+    "subtitle": "Car wash service at your doorstep",
+    "description": "Book an appointment to wash your car wherever you want, whenever you want",
+    "quickActions": "Services",
+    "onDemand": "On-Demand Booking",
+    "onDemandDesc": "Book a one-time car wash appointment",
+    "subscription": "Subscription",
+    "subscriptionDesc": "Subscribe for regular car wash service",
+    "howItWorks": "How it works",
+    "step1": "Choose service type",
+    "step2": "Select time and location",
+    "step3": "Enter vehicle details",
+    "step4": "Get confirmation"
+  },
+  "booking": {
+    "title": "New Booking",
+    "selectService": "Select Service Type",
+    "selectTime": "Select Time",
+    "enterAddress": "Enter Address",
+    "enterVehicle": "Vehicle Details",
+    "confirmation": "Booking Confirmation",
+    "serviceType": {
+      "title": "Service Type",
+      "standard": "Standard",
+      "standardDesc": "Exterior car wash",
+      "premium": "Premium",
+      "premiumDesc": "Exterior and interior wash",
+      "deluxe": "Deluxe",
+      "deluxeDesc": "Complete wash with polish"
+    },
+    "timeSlot": {
+      "title": "Select Date and Time",
+      "date": "Date",
+      "time": "Time",
+      "morning": "AM",
+      "afternoon": "PM",
+      "evening": "Evening",
+      "available": "Available",
+      "unavailable": "Unavailable"
+    },
+    "address": {
+      "title": "Address",
+      "street": "Street",
+      "district": "District",
+      "city": "City",
+      "buildingNumber": "Building Number",
+      "additionalInfo": "Additional Information",
+      "selectCity": "Select City"
+    },
+    "vehicle": {
+      "title": "Vehicle Details",
+      "make": "Make",
+      "model": "Model",
+      "year": "Year",
+      "color": "Color",
+      "licensePlate": "License Plate",
+      "notes": "Notes"
+    },
+    "summary": {
+      "title": "Booking Summary",
+      "service": "Service",
+      "date": "Date",
+      "time": "Time",
+      "address": "Address",
+      "vehicle": "Vehicle",
+      "price": "Price",
+      "provider": "Service Provider",
+      "phone": "Phone Number"
+    },
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "messages": {
+      "success": "Booking created successfully!",
+      "failed": "Failed to create booking",
+      "noSlots": "No available time slots",
+      "selectServiceFirst": "Please select a service type first"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "personalInfo": "Personal Information",
+    "name": "Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "language": "Language",
+    "preferences": "Preferences",
+    "notifications": "Notifications",
+    "logout": "Logout"
+  },
+  "prices": {
+    "sar": "SAR",
+    "standard": "50",
+    "premium": "80",
+    "deluxe": "120"
+  }
+}

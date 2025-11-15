@@ -1,0 +1,150 @@
+{
+  "common": {
+    "appName": "نجم",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "success": "تم بنجاح",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "comingSoon": "قريباً",
+    "required": "هذا الحقل مطلوب",
+    "invalidPhone": "رقم الهاتف غير صحيح",
+    "invalidEmail": "البريد الإلكتروني غير صحيح"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "booking": "حجز",
+    "subscriptions": "الاشتراكات",
+    "profile": "الملف الشخصي",
+    "myBookings": "حجوزاتي",
+    "settings": "الإعدادات",
+    "language": "اللغة"
+  },
+  "buttons": {
+    "bookNow": "احجز الآن",
+    "viewDetails": "عرض التفاصيل",
+    "continue": "متابعة",
+    "goBack": "العودة",
+    "tryAgain": "حاول مرة أخرى",
+    "contactSupport": "تواصل مع الدعم"
+  },
+  "errors": {
+    "generic": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "network": "خطأ في الاتصال. تحقق من اتصالك بالإنترنت.",
+    "notFound": "الصفحة غير موجودة",
+    "unauthorized": "غير مصرح لك بالوصول",
+    "validation": "يرجى التحقق من البيانات المدخلة",
+    "bookingFailed": "فشل إنشاء الحجز. يرجى المحاولة مرة أخرى."
+  },
+  "home": {
+    "welcome": "مرحباً بك في نجم",
+    "subtitle": "خدمة غسيل السيارات في منزلك",
+    "description": "احجز موعداً لغسيل سيارتك في المكان الذي تريده، في الوقت الذي يناسبك",
+    "quickActions": "الخدمات",
+    "onDemand": "حجز مباشر",
+    "onDemandDesc": "احجز موعداً لغسيل سيارتك مرة واحدة",
+    "subscription": "اشتراك",
+    "subscriptionDesc": "اشترك للحصول على خدمة غسيل دورية",
+    "howItWorks": "كيف يعمل التطبيق",
+    "step1": "اختر نوع الخدمة",
+    "step2": "حدد الوقت والمكان",
+    "step3": "أدخل بيانات السيارة",
+    "step4": "احصل على التأكيد"
+  },
+  "booking": {
+    "title": "حجز جديد",
+    "selectService": "اختر نوع الخدمة",
+    "selectTime": "اختر الوقت",
+    "enterAddress": "أدخل العنوان",
+    "enterVehicle": "بيانات السيارة",
+    "confirmation": "تأكيد الحجز",
+    "serviceType": {
+      "title": "نوع الخدمة",
+      "standard": "عادي",
+      "standardDesc": "غسيل خارجي للسيارة",
+      "premium": "مميز",
+      "premiumDesc": "غسيل خارجي وداخلي",
+      "deluxe": "فاخر",
+      "deluxeDesc": "غسيل شامل مع تلميع"
+    },
+    "timeSlot": {
+      "title": "اختر التاريخ والوقت",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "morning": "صباحاً",
+      "afternoon": "ظهراً",
+      "evening": "مساءً",
+      "available": "متاح",
+      "unavailable": "غير متاح"
+    },
+    "address": {
+      "title": "العنوان",
+      "street": "الشارع",
+      "district": "الحي",
+      "city": "المدينة",
+      "buildingNumber": "رقم المبنى",
+      "additionalInfo": "معلومات إضافية",
+      "selectCity": "اختر المدينة"
+    },
+    "vehicle": {
+      "title": "بيانات السيارة",
+      "make": "الصانع",
+      "model": "الموديل",
+      "year": "سنة الصنع",
+      "color": "اللون",
+      "licensePlate": "رقم اللوحة",
+      "notes": "ملاحظات"
+    },
+    "summary": {
+      "title": "ملخص الحجز",
+      "service": "الخدمة",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "address": "العنوان",
+      "vehicle": "السيارة",
+      "price": "السعر",
+      "provider": "مقدم الخدمة",
+      "phone": "رقم الهاتف"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "confirmed": "مؤكد",
+      "inProgress": "جاري التنفيذ",
+      "completed": "مكتمل",
+      "cancelled": "ملغي"
+    },
+    "messages": {
+      "success": "تم إنشاء الحجز بنجاح!",
+      "failed": "فشل إنشاء الحجز",
+      "noSlots": "لا توجد مواعيد متاحة",
+      "selectServiceFirst": "يرجى اختيار نوع الخدمة أولاً"
+    }
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "personalInfo": "المعلومات الشخصية",
+    "name": "الاسم",
+    "phone": "رقم الهاتف",
+    "email": "البريد الإلكتروني",
+    "language": "اللغة",
+    "preferences": "التفضيلات",
+    "notifications": "الإشعارات",
+    "logout": "تسجيل الخروج"
+  },
+  "prices": {
+    "sar": "ريال",
+    "standard": "50",
+    "premium": "80",
+    "deluxe": "120"
+  }
+}

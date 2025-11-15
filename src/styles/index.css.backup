@@ -1,0 +1,690 @@
+@import "tailwindcss";
+
+/* iOS-style custom classes */
+.btn-ios {
+  font-weight: 500;
+  transition: all 200ms;
+  border-radius: 10px;
+}
+
+.btn-ios:active {
+  transform: scale(0.95);
+}
+
+.btn-ios-primary {
+  background-color: #192341;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  font-weight: 500;
+  transition: all 200ms;
+}
+
+.btn-ios-primary:active {
+  transform: scale(0.95);
+}
+
+.btn-ios-secondary {
+  padding: 0.75rem 1.5rem;
+  background-color: #F2F2F7;
+  color: #192341;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 200ms;
+}
+
+.btn-ios-secondary:active {
+  transform: scale(0.95);
+}
+
+/* iOS-style card */
+.card-ios {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* iOS-style input */
+.input-ios {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  transition: all 200ms;
+}
+
+.input-ios:focus {
+  outline: none;
+  ring: 2px;
+  ring-color: #192341;
+  border-color: transparent;
+}
+
+/* iOS-style navigation tab */
+.nav-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  transition: color 200ms;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.nav-tab-active {
+  color: #192341;
+}
+
+.nav-tab-inactive {
+  color: #9ca3af;
+}
+
+/* Touch target minimum size */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* RTL support */
+[dir="rtl"] {
+  direction: rtl;
+}
+
+[dir="ltr"] {
+  direction: ltr;
+}
+
+/* iOS-style animations */
+@layer utilities {
+  .ios-bounce {
+    animation: iosBounce 0.3s ease-in-out;
+  }
+  
+  @keyframes iosBounce {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(0.95); }
+  }
+}
+
+/* Custom scrollbar for iOS look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Mobile-first base styles */
+body {
+  background-color: #FFFFFF;
+  color: #111827;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure proper mobile viewport */
+@media (max-width: 428px) {
+  body {
+    font-size: 16px; /* Prevent iOS zoom on input focus */
+  }
+}
+
+/* Layout styles */
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  z-index: 50;
+  height: 60px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 1rem;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 2.5rem;
+  width: auto;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.layout-main {
+  flex: 1;
+  padding-bottom: 5rem;
+  margin-top: 60px;
+}
+
+/* Language Toggle */
+.language-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  background-color: #F2F2F7;
+  color: #192341;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.language-icon {
+  font-size: 1.125rem;
+}
+
+.language-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+  z-index: 40;
+  height: 70px;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.bottom-nav-container {
+  display: flex;
+  align-items: center;
+  justify-around;
+  height: 100%;
+}
+
+.nav-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-width: 44px;
+  min-height: 44px;
+  flex: 1;
+  color: #9ca3af;
+  transition: color 200ms;
+  text-decoration: none;
+}
+
+.nav-tab.active {
+  color: #192341;
+}
+
+.nav-tab-icon {
+  font-size: 1.5rem;
+}
+
+.nav-tab-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Home Page */
+.home-page {
+  @apply p-4 space-y-6;
+}
+
+.hero-section {
+  @apply text-center py-8;
+}
+
+.hero-content {
+  @apply space-y-4;
+}
+
+.hero-title {
+  @apply text-3xl font-bold text-primary;
+}
+
+.hero-subtitle {
+  @apply text-xl text-gray-700;
+}
+
+.hero-description {
+  @apply text-gray-600 leading-relaxed;
+}
+
+.quick-actions-section {
+  @apply space-y-4;
+}
+
+.section-title {
+  @apply text-2xl font-bold text-primary mb-4;
+}
+
+.services-grid {
+  @apply grid grid-cols-1 gap-4;
+}
+
+.service-card {
+  @apply text-center space-y-3 cursor-pointer transition-transform active:scale-95;
+}
+
+.service-card.disabled {
+  @apply opacity-60 cursor-not-allowed;
+}
+
+.service-icon {
+  @apply text-5xl mb-2;
+}
+
+.service-title {
+  @apply text-xl font-semibold text-primary;
+}
+
+.service-description {
+  @apply text-gray-600 text-sm;
+}
+
+.how-it-works-section {
+  @apply space-y-4;
+}
+
+.steps-container {
+  @apply flex flex-col gap-4;
+}
+
+.step-item {
+  @apply flex items-center gap-3 p-4 bg-ios-gray rounded-ios;
+}
+
+.step-number {
+  @apply w-10 h-10 flex items-center justify-center bg-primary text-white font-bold rounded-full flex-shrink-0;
+}
+
+.step-text {
+  @apply text-gray-700 flex-1;
+}
+
+.step-divider {
+  @apply text-center text-primary text-2xl font-bold;
+}
+
+/* Input Components */
+.input-container {
+  @apply mb-4;
+}
+
+.input-label {
+  @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+.input-error {
+  @apply text-sm text-red-500 mt-1 block;
+}
+
+/* Booking Page */
+.booking-page {
+  @apply p-4 min-h-screen;
+}
+
+.booking-progress {
+  @apply mb-6;
+}
+
+.progress-bar {
+  @apply w-full h-2 bg-ios-gray rounded-full overflow-hidden;
+}
+
+.progress-fill {
+  @apply h-full bg-primary transition-all duration-300;
+}
+
+.progress-text {
+  @apply text-center text-sm text-gray-600 mt-2;
+}
+
+.booking-content {
+  @apply mb-6;
+}
+
+.booking-actions {
+  @apply flex gap-3 sticky bottom-20 bg-white p-4 -mx-4 border-t border-gray-200;
+}
+
+/* Service Type Selector */
+.service-type-selector {
+  @apply space-y-4;
+}
+
+.service-type-card {
+  @apply relative;
+}
+
+.service-type-card.selected {
+  @apply border-2 border-primary bg-blue-50;
+}
+
+.service-type-header {
+  @apply flex justify-between items-start mb-2;
+}
+
+.service-type-name {
+  @apply text-lg font-semibold text-primary;
+}
+
+.service-type-price {
+  @apply text-lg font-bold text-primary;
+}
+
+.service-type-description {
+  @apply text-gray-600 text-sm mb-2;
+}
+
+.service-type-duration {
+  @apply text-sm text-gray-500;
+}
+
+.service-type-check {
+  @apply absolute top-2 right-2 text-primary text-2xl;
+}
+
+/* Time Slot Picker */
+.time-slot-picker {
+  @apply space-y-6;
+}
+
+.subsection-title {
+  @apply text-lg font-semibold text-primary mb-3;
+}
+
+.date-selector {
+  @apply space-y-3;
+}
+
+.date-list {
+  @apply flex overflow-x-auto gap-3 pb-2;
+}
+
+.date-card {
+  @apply min-w-[120px] text-center cursor-pointer;
+}
+
+.date-card.selected {
+  @apply border-2 border-primary bg-blue-50;
+}
+
+.date-label {
+  @apply text-sm font-medium text-gray-700;
+}
+
+.date-full {
+  @apply text-xs text-gray-500 mt-1;
+}
+
+.time-selector {
+  @apply space-y-3;
+}
+
+.time-slots-grid {
+  @apply grid grid-cols-3 gap-3;
+}
+
+.time-slot-button {
+  @apply w-full;
+}
+
+/* Forms */
+.form-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.form-grid .col-span-2 {
+  @apply md:col-span-2;
+}
+
+/* Booking Confirmation */
+.booking-confirmation {
+  @apply text-center space-y-6;
+}
+
+.confirmation-icon {
+  @apply text-6xl text-green-500 mb-4;
+}
+
+.confirmation-title {
+  @apply text-2xl font-bold text-primary;
+}
+
+.confirmation-id {
+  @apply text-gray-600 text-sm;
+}
+
+.confirmation-details {
+  @apply text-left space-y-3;
+}
+
+.detail-row {
+  @apply flex justify-between py-2 border-b border-gray-100 last:border-0;
+}
+
+.detail-label {
+  @apply text-gray-600 font-medium;
+}
+
+.detail-value {
+  @apply text-gray-900;
+}
+
+.detail-value.price {
+  @apply text-primary font-bold text-lg;
+}
+
+.provider-details {
+  @apply space-y-3;
+}
+
+.provider-title {
+  @apply text-lg font-semibold text-primary;
+}
+
+.provider-info {
+  @apply space-y-2;
+}
+
+.provider-name {
+  @apply text-gray-900 font-medium;
+}
+
+.provider-phone, .provider-rating {
+  @apply text-gray-600 text-sm;
+}
+
+/* My Bookings Page */
+.my-bookings-page {
+  @apply p-4;
+}
+
+.page-title {
+  @apply text-2xl font-bold text-primary mb-6;
+}
+
+.bookings-list {
+  @apply space-y-4 mb-6;
+}
+
+.booking-card {
+  @apply space-y-3;
+}
+
+.booking-header {
+  @apply flex justify-between items-start;
+}
+
+.booking-id {
+  @apply text-sm text-gray-600;
+}
+
+.booking-status {
+  @apply text-xs px-2 py-1 rounded-full font-medium;
+}
+
+.status-pending {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-confirmed {
+  @apply bg-green-100 text-green-800;
+}
+
+.status-inProgress {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.status-completed {
+  @apply bg-gray-100 text-gray-800;
+}
+
+.status-cancelled {
+  @apply bg-red-100 text-red-800;
+}
+
+.booking-details {
+  @apply space-y-2;
+}
+
+.booking-service {
+  @apply font-semibold text-primary;
+}
+
+.booking-datetime, .booking-vehicle {
+  @apply text-sm text-gray-600;
+}
+
+.booking-footer {
+  @apply flex justify-between items-center pt-2 border-t border-gray-100;
+}
+
+.booking-price {
+  @apply text-primary font-bold;
+}
+
+.bookings-actions {
+  @apply sticky bottom-20 bg-white p-4 -mx-4 border-t border-gray-200;
+}
+
+.empty-state {
+  @apply text-center py-12 space-y-4;
+}
+
+.empty-icon {
+  @apply text-6xl mb-4;
+}
+
+.empty-text {
+  @apply text-gray-600;
+}
+
+/* Profile Page */
+.profile-page {
+  @apply p-4 space-y-4;
+}
+
+.profile-section {
+  @apply space-y-4;
+}
+
+.profile-info {
+  @apply space-y-3;
+}
+
+.info-item {
+  @apply flex justify-between py-2 border-b border-gray-100 last:border-0;
+}
+
+.info-label {
+  @apply text-gray-600 font-medium;
+}
+
+.info-value {
+  @apply text-gray-900;
+}
+
+.profile-note {
+  @apply text-center p-4 bg-ios-gray rounded-ios;
+}
+
+.profile-note p {
+  @apply text-sm text-gray-600;
+}
+
+/* Not Found Page */
+.not-found-page {
+  @apply flex items-center justify-center min-h-[60vh] p-4;
+}
+
+.not-found-content {
+  @apply text-center space-y-6;
+}
+
+.not-found-icon {
+  @apply text-8xl font-bold text-primary;
+}
+
+.not-found-title {
+  @apply text-2xl font-bold text-gray-900;
+}
+
+.not-found-text {
+  @apply text-gray-600;
+}
+
+.not-found-actions {
+  @apply flex justify-center;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .services-grid {
+    @apply grid-cols-2;
+  }
+  
+  .steps-container {
+    @apply flex-row items-start;
+  }
+  
+  .step-divider {
+    @apply mt-6;
+  }
+}
